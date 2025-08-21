@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding:0 ;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+body{
+    background-color: #1caefc;
+}
+
+.weather-container{
+ 
+color: black;
+border: 50%;
+border-radius: 2px solid white;
+font-size: 1.5rem;
+height: 200px;
+width: 300px;
+margin-top: 50px;
+margin-left: 200px;
+}
+
+.Search {
+  width: 300px;
+  padding: 0.7rem 1rem;
+  border: 2px solid #fff;
+  border-radius: 25px;
+  outline: none;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.Search::placeholder {
+  color: #f0f0f0;
+}
+
+.Search:focus {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: #000;
+  color: #000;
+}
+
+#Searchbtn {
+  margin-left: 10px;
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 25px;
+  background: #fff;
+  color: #1caefc;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#Searchbtn:hover {
+  background: #1caefc;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+#temp{
+    font-size: 4.5rem;
+}
+#time-location{
+    font-size: 2rem;
+}
+
+#Searchbtn{
+    padding: 0.5rem;
+    background-color: white;
+    color: black;
+    margin-top: 1rem;
+    font-size: 1rem;
+    outline: none;
+    cursor: pointer;
+}
